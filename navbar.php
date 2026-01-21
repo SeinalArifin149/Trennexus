@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        /* Navbar bawah */
+        .navbar-bottom {
+            background: #fff;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1); /* Navbar tetap di bawah */
+            position: fixed;
+            bottom: 0; /* Menempel di bagian bawah layar */
+            width: 100%; /* Memenuhi lebar layar */
+            z-index: 1030; /* Memastikan navbar berada di atas elemen lain */
+        }
+        .navbar-bottom .nav-item .nav-link {
+            color: #666;
+            transition: color 0.3s ease;
+        }
+        .navbar-bottom .nav-item .nav-link:hover {
+            color: #5476B3;
+        }
+        .navbar-bottom .nav-item .nav-link i {
+            transition: transform 0.3s ease;
+        }
+        .navbar-bottom .nav-item .nav-link:hover i {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand navbar-bottom navbar-light">
+        <ul class="navbar-nav nav-justified w-100">
+            <li class="nav-item">
+                <a class="nav-link" href="beranda.php"><i class="fas fa-home fa-lg"></i><br>Beranda</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="keranjang.php"><i class="fas fa-shopping-cart fa-lg"></i><br>Keranjang</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="favorite.php"><i class="fas fa-heart fa-lg"></i><br>Favorit</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="Akun.php"><i class="fas fa-user fa-lg"></i><br>Me</a>
+            </li>
+        </ul>
+    </nav>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
